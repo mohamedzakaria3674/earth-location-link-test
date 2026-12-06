@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Placemark><name>Public synthetic test point</name><LookAt><longitude>0</longitude><latitude>0</latitude><range>500</range></LookAt><Point><coordinates>0,0,0</coordinates></Point></Placemark></kml>
